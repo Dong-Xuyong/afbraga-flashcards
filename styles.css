@@ -105,6 +105,28 @@ body {
 }
 .skip-link:focus { transform: translateY(0); }
 
+#topbar-title {
+  display: flex;
+  align-items: center;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+.dx-title-link {
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.dx-title-link:focus-visible {
+  outline: 2px solid var(--dx-accent, var(--accent));
+  outline-offset: 2px;
+}
+
 .dx-header .dong-theme-toggle {
   position: static;
   width: 44px;
